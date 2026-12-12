@@ -2,7 +2,7 @@
 
 - Name: Ammara Mushtaq
 - Roll number: <your roll number>
-- Class: <your class>
+- Class: <HCCDA AI Batch 02>
 
 ## What it does
 - `search_policy`: RAG tool over `data/store_policy.txt`
